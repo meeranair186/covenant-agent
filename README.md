@@ -30,7 +30,7 @@ Supported covenant families: advance rate, facility limit, max days past due, mi
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/covenant-monitor.git && cd covenant-monitor
+git clone https://github.com/meeranair186/covenant-agent.git && cd covenant-agent
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dashboard,dev]"
 
