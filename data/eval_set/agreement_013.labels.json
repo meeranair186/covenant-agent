@@ -1,0 +1,45 @@
+{
+  "name": "agreement_013",
+  "borrower": "Summit Finance SPV LLC",
+  "lender": "Keystone Credit Fund LP",
+  "has_trap": true,
+  "covenants": [
+    {
+      "type": "advance_rate",
+      "threshold": 0.75,
+      "clause_ref": "Section 2.2",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "facility_limit",
+      "threshold": 75000000.0,
+      "clause_ref": "Section 2.1",
+      "alt_refs": [],
+      "difficulty": "medium"
+    },
+    {
+      "type": "eligibility_max_dpd",
+      "threshold": 30,
+      "clause_ref": "Section 1.1",
+      "alt_refs": [
+        "Section 5.1(a)"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "type": "concentration_obligor",
+      "threshold": 0.05,
+      "clause_ref": "Section 6.2(a)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "min_wa_interest_rate",
+      "threshold": 0.1,
+      "clause_ref": "Section 7.1(a)",
+      "alt_refs": [],
+      "difficulty": "hard"
+    }
+  ]
+}

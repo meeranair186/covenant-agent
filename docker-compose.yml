@@ -1,0 +1,27 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: covmon
+      POSTGRES_PASSWORD: covmon
+      POSTGRES_DB: covmon
+    ports: ["5432:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U covmon"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build: .
+    env_file: [.env]
+    environment:
+      DATABASE_URL: postgresql+psycopg://covmon:covmon@db:5432/covmon
+    ports: ["8000:8000"]
+    depends_on:
+      db: { condition: service_healthy }
+
+  dashboard:
+    build: .
+    env_file: [.env]
+    command: ["streamlit", "run", "dashboard/app.py", "--server.address=0.0.0.0", "--server.port=8501"]
+    ports: ["8501:8501"]

@@ -1,0 +1,85 @@
+{
+  "name": "sample_agreement",
+  "borrower": "Granite Credit Trust LLC",
+  "lender": "Keystone Credit Fund LP",
+  "has_trap": false,
+  "covenants": [
+    {
+      "type": "advance_rate",
+      "threshold": 0.85,
+      "clause_ref": "Section 2.2",
+      "alt_refs": [],
+      "difficulty": "hard"
+    },
+    {
+      "type": "facility_limit",
+      "threshold": 150000000.0,
+      "clause_ref": "Section 2.1",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "eligibility_max_dpd",
+      "threshold": 60,
+      "clause_ref": "Section 5.1(a)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "concentration_obligor",
+      "threshold": 0.08,
+      "clause_ref": "Section 6.2(a)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "eligibility_min_fico",
+      "threshold": 640,
+      "clause_ref": "Section 5.1(b)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "eligibility_max_remaining_term",
+      "threshold": 48,
+      "clause_ref": "Section 5.1(c)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "concentration_state",
+      "threshold": 0.35,
+      "clause_ref": "Section 6.2(b)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "concentration_industry",
+      "threshold": 0.3,
+      "clause_ref": "Section 6.2(c)",
+      "alt_refs": [],
+      "difficulty": "medium"
+    },
+    {
+      "type": "max_delinquency_ratio",
+      "threshold": 0.08,
+      "clause_ref": "Section 7.1(a)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "max_default_ratio",
+      "threshold": 0.04,
+      "clause_ref": "Section 7.1(b)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "min_wa_interest_rate",
+      "threshold": 0.08,
+      "clause_ref": "Section 7.1(c)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,1295 @@
+{
+  "summary": {
+    "labels": 128,
+    "predictions": 87,
+    "exact_match_precision": 0.885,
+    "exact_match_recall": 0.602,
+    "exact_match_f1": 0.716,
+    "type_recall": 0.68,
+    "wrong_value": 10,
+    "false_positive_types": 0,
+    "clause_accuracy_when_found": 0.897,
+    "accuracy_by_difficulty": {
+      "easy": 0.896,
+      "hard": 0.029,
+      "medium": 0.717
+    },
+    "accuracy_by_type": {
+      "advance_rate": 0.8,
+      "concentration_industry": 0.909,
+      "concentration_obligor": 0.267,
+      "concentration_state": 0.636,
+      "eligibility_max_dpd": 0.267,
+      "eligibility_max_remaining_term": 0.7,
+      "eligibility_min_fico": 0.375,
+      "facility_limit": 0.733,
+      "max_default_ratio": 0.625,
+      "max_delinquency_ratio": 0.889,
+      "min_wa_interest_rate": 0.545
+    },
+    "method": "rule",
+    "agreements": 15,
+    "seconds": 0.2,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "per_agreement": [
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "easy",
+          "gold": 0.875,
+          "pred": 0.875,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "hard",
+          "gold": 50000000.0,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "medium",
+          "gold": 60,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "medium",
+          "gold": 0.08,
+          "pred": 0.08,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_min_fico",
+          "difficulty": "medium",
+          "gold": 580,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_state",
+          "difficulty": "hard",
+          "gold": 0.2,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_industry",
+          "difficulty": "easy",
+          "gold": 0.4,
+          "pred": 0.4,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "max_delinquency_ratio",
+          "difficulty": "medium",
+          "gold": 0.1,
+          "pred": 0.1,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "max_default_ratio",
+          "difficulty": "medium",
+          "gold": 0.04,
+          "pred": 0.04,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_001",
+      "agent_steps": 0
+    },
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "medium",
+          "gold": 0.85,
+          "pred": 0.85,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "medium",
+          "gold": 250000000.0,
+          "pred": 250000000.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "medium",
+          "gold": 90,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "hard",
+          "gold": 0.15,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_min_fico",
+          "difficulty": "medium",
+          "gold": 580,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_max_remaining_term",
+          "difficulty": "hard",
+          "gold": 60,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "max_delinquency_ratio",
+          "difficulty": "medium",
+          "gold": 0.08,
+          "pred": 0.08,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "max_default_ratio",
+          "difficulty": "hard",
+          "gold": 0.04,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "min_wa_interest_rate",
+          "difficulty": "hard",
+          "gold": 0.1,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_002",
+      "agent_steps": 0
+    },
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "easy",
+          "gold": 0.9,
+          "pred": 0.9,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "medium",
+          "gold": 250000000.0,
+          "pred": 250000000.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "medium",
+          "gold": 60,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "medium",
+          "gold": 0.08,
+          "pred": 0.25,
+          "found": true,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_max_remaining_term",
+          "difficulty": "easy",
+          "gold": 48,
+          "pred": 48.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_state",
+          "difficulty": "hard",
+          "gold": 0.35,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_industry",
+          "difficulty": "medium",
+          "gold": 0.4,
+          "pred": 0.4,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "max_default_ratio",
+          "difficulty": "hard",
+          "gold": 0.03,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "min_wa_interest_rate",
+          "difficulty": "hard",
+          "gold": 0.08,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_003",
+      "agent_steps": 0
+    },
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "easy",
+          "gold": 0.875,
+          "pred": 0.875,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "medium",
+          "gold": 100000000.0,
+          "pred": 100000000.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "hard",
+          "gold": 30,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "easy",
+          "gold": 0.05,
+          "pred": 0.25,
+          "found": true,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_max_remaining_term",
+          "difficulty": "hard",
+          "gold": 60,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_state",
+          "difficulty": "hard",
+          "gold": 0.25,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_industry",
+          "difficulty": "easy",
+          "gold": 0.3,
+          "pred": 0.3,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "max_delinquency_ratio",
+          "difficulty": "medium",
+          "gold": 0.08,
+          "pred": 0.08,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "max_default_ratio",
+          "difficulty": "easy",
+          "gold": 0.05,
+          "pred": 0.05,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_004",
+      "agent_steps": 0
+    },
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "easy",
+          "gold": 0.75,
+          "pred": 0.75,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "hard",
+          "gold": 50000000.0,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "easy",
+          "gold": 30,
+          "pred": 30.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "easy",
+          "gold": 0.05,
+          "pred": 0.25,
+          "found": true,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_min_fico",
+          "difficulty": "medium",
+          "gold": 580,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "max_delinquency_ratio",
+          "difficulty": "medium",
+          "gold": 0.1,
+          "pred": 0.1,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_005",
+      "agent_steps": 0
+    },
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "easy",
+          "gold": 0.85,
+          "pred": 0.85,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "hard",
+          "gold": 200000000.0,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "hard",
+          "gold": 90,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "medium",
+          "gold": 0.05,
+          "pred": 0.25,
+          "found": true,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_max_remaining_term",
+          "difficulty": "easy",
+          "gold": 84,
+          "pred": 84.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_state",
+          "difficulty": "medium",
+          "gold": 0.3,
+          "pred": 0.3,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_industry",
+          "difficulty": "medium",
+          "gold": 0.4,
+          "pred": 0.4,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "min_wa_interest_rate",
+          "difficulty": "medium",
+          "gold": 0.14,
+          "pred": 0.14,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_006",
+      "agent_steps": 0
+    },
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "easy",
+          "gold": 0.75,
+          "pred": 0.75,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "easy",
+          "gold": 150000000.0,
+          "pred": 150000000.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "easy",
+          "gold": 90,
+          "pred": 90.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "easy",
+          "gold": 0.08,
+          "pred": 0.08,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_max_remaining_term",
+          "difficulty": "medium",
+          "gold": 84,
+          "pred": 84.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_state",
+          "difficulty": "hard",
+          "gold": 0.35,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_industry",
+          "difficulty": "easy",
+          "gold": 0.25,
+          "pred": 0.25,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "max_delinquency_ratio",
+          "difficulty": "easy",
+          "gold": 0.06,
+          "pred": 0.06,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "max_default_ratio",
+          "difficulty": "easy",
+          "gold": 0.03,
+          "pred": 0.03,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "min_wa_interest_rate",
+          "difficulty": "medium",
+          "gold": 0.12,
+          "pred": 0.12,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_007",
+      "agent_steps": 0
+    },
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "medium",
+          "gold": 0.85,
+          "pred": 0.85,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "easy",
+          "gold": 150000000.0,
+          "pred": 150000000.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "easy",
+          "gold": 60,
+          "pred": 60.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "easy",
+          "gold": 0.08,
+          "pred": 0.25,
+          "found": true,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_min_fico",
+          "difficulty": "hard",
+          "gold": 620,
+          "pred": 620.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_state",
+          "difficulty": "medium",
+          "gold": 0.35,
+          "pred": 0.35,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_industry",
+          "difficulty": "hard",
+          "gold": 0.3,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "max_default_ratio",
+          "difficulty": "medium",
+          "gold": 0.05,
+          "pred": 0.05,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "min_wa_interest_rate",
+          "difficulty": "easy",
+          "gold": 0.08,
+          "pred": 0.08,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_008",
+      "agent_steps": 0
+    },
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "medium",
+          "gold": 0.75,
+          "pred": 0.75,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "medium",
+          "gold": 75000000.0,
+          "pred": 75000000.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "medium",
+          "gold": 60,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "hard",
+          "gold": 0.15,
+          "pred": 0.25,
+          "found": true,
+          "value_correct": false,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_min_fico",
+          "difficulty": "easy",
+          "gold": 600,
+          "pred": 600.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_state",
+          "difficulty": "easy",
+          "gold": 0.25,
+          "pred": 0.25,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_industry",
+          "difficulty": "medium",
+          "gold": 0.4,
+          "pred": 0.4,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "max_default_ratio",
+          "difficulty": "easy",
+          "gold": 0.05,
+          "pred": 0.05,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "min_wa_interest_rate",
+          "difficulty": "easy",
+          "gold": 0.08,
+          "pred": 0.08,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_009",
+      "agent_steps": 0
+    },
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "medium",
+          "gold": 0.75,
+          "pred": 0.75,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "easy",
+          "gold": 200000000.0,
+          "pred": 200000000.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "hard",
+          "gold": 30,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "easy",
+          "gold": 0.08,
+          "pred": 0.25,
+          "found": true,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_min_fico",
+          "difficulty": "medium",
+          "gold": 640,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_max_remaining_term",
+          "difficulty": "easy",
+          "gold": 60,
+          "pred": 60.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_state",
+          "difficulty": "medium",
+          "gold": 0.3,
+          "pred": 0.3,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_industry",
+          "difficulty": "medium",
+          "gold": 0.25,
+          "pred": 0.25,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "max_delinquency_ratio",
+          "difficulty": "medium",
+          "gold": 0.06,
+          "pred": 0.06,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "min_wa_interest_rate",
+          "difficulty": "hard",
+          "gold": 0.14,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_010",
+      "agent_steps": 0
+    },
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "easy",
+          "gold": 0.75,
+          "pred": 0.75,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "medium",
+          "gold": 200000000.0,
+          "pred": 200000000.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "medium",
+          "gold": 90,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "hard",
+          "gold": 0.15,
+          "pred": 0.25,
+          "found": true,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_min_fico",
+          "difficulty": "medium",
+          "gold": 660,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_max_remaining_term",
+          "difficulty": "medium",
+          "gold": 84,
+          "pred": 84.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_state",
+          "difficulty": "easy",
+          "gold": 0.2,
+          "pred": 0.2,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_industry",
+          "difficulty": "easy",
+          "gold": 0.25,
+          "pred": 0.25,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "max_delinquency_ratio",
+          "difficulty": "hard",
+          "gold": 0.05,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "min_wa_interest_rate",
+          "difficulty": "hard",
+          "gold": 0.12,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_011",
+      "agent_steps": 0
+    },
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "hard",
+          "gold": 0.8,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "medium",
+          "gold": 75000000.0,
+          "pred": 75000000.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "hard",
+          "gold": 60,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "easy",
+          "gold": 0.08,
+          "pred": 0.08,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_min_fico",
+          "difficulty": "easy",
+          "gold": 600,
+          "pred": 600.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_max_remaining_term",
+          "difficulty": "easy",
+          "gold": 60,
+          "pred": 60.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_state",
+          "difficulty": "medium",
+          "gold": 0.2,
+          "pred": 0.2,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "max_delinquency_ratio",
+          "difficulty": "easy",
+          "gold": 0.05,
+          "pred": 0.05,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "max_default_ratio",
+          "difficulty": "hard",
+          "gold": 0.05,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "min_wa_interest_rate",
+          "difficulty": "medium",
+          "gold": 0.08,
+          "pred": 0.08,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_012",
+      "agent_steps": 0
+    },
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "easy",
+          "gold": 0.75,
+          "pred": 0.75,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "medium",
+          "gold": 75000000.0,
+          "pred": 75000000.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "medium",
+          "gold": 30,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "easy",
+          "gold": 0.05,
+          "pred": 0.25,
+          "found": true,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "min_wa_interest_rate",
+          "difficulty": "hard",
+          "gold": 0.1,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_013",
+      "agent_steps": 0
+    },
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "hard",
+          "gold": 0.82,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "hard",
+          "gold": 100000000.0,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "hard",
+          "gold": 60,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "hard",
+          "gold": 0.08,
+          "pred": 0.25,
+          "found": true,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "eligibility_max_remaining_term",
+          "difficulty": "easy",
+          "gold": 60,
+          "pred": 60.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_state",
+          "difficulty": "easy",
+          "gold": 0.2,
+          "pred": 0.2,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_industry",
+          "difficulty": "easy",
+          "gold": 0.3,
+          "pred": 0.3,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "max_delinquency_ratio",
+          "difficulty": "easy",
+          "gold": 0.08,
+          "pred": 0.08,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "min_wa_interest_rate",
+          "difficulty": "easy",
+          "gold": 0.14,
+          "pred": 0.14,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_014",
+      "agent_steps": 0
+    },
+    {
+      "rows": [
+        {
+          "type": "advance_rate",
+          "difficulty": "hard",
+          "gold": 0.8,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "facility_limit",
+          "difficulty": "medium",
+          "gold": 100000000.0,
+          "pred": 100000000.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_max_dpd",
+          "difficulty": "easy",
+          "gold": 60,
+          "pred": 60.0,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "concentration_obligor",
+          "difficulty": "easy",
+          "gold": 0.08,
+          "pred": 0.08,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        },
+        {
+          "type": "eligibility_max_remaining_term",
+          "difficulty": "hard",
+          "gold": 60,
+          "pred": null,
+          "found": false,
+          "value_correct": false,
+          "clause_correct": false
+        },
+        {
+          "type": "concentration_industry",
+          "difficulty": "easy",
+          "gold": 0.4,
+          "pred": 0.4,
+          "found": true,
+          "value_correct": true,
+          "clause_correct": true
+        }
+      ],
+      "false_positive_types": [],
+      "agreement": "agreement_015",
+      "agent_steps": 0
+    }
+  ]
+}

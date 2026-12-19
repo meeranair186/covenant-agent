@@ -1,0 +1,73 @@
+{
+  "name": "agreement_001",
+  "borrower": "Bluestone Receivables Funding LLC",
+  "lender": "Pinnacle Capital Partners",
+  "has_trap": false,
+  "covenants": [
+    {
+      "type": "advance_rate",
+      "threshold": 0.875,
+      "clause_ref": "Section 2.2",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "facility_limit",
+      "threshold": 50000000.0,
+      "clause_ref": "Section 2.1",
+      "alt_refs": [],
+      "difficulty": "hard"
+    },
+    {
+      "type": "eligibility_max_dpd",
+      "threshold": 60,
+      "clause_ref": "Section 1.1",
+      "alt_refs": [
+        "Section 5.1(a)"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "type": "concentration_obligor",
+      "threshold": 0.08,
+      "clause_ref": "Section 6.2(a)",
+      "alt_refs": [],
+      "difficulty": "medium"
+    },
+    {
+      "type": "eligibility_min_fico",
+      "threshold": 580,
+      "clause_ref": "Section 5.1(b)",
+      "alt_refs": [],
+      "difficulty": "medium"
+    },
+    {
+      "type": "concentration_state",
+      "threshold": 0.2,
+      "clause_ref": "Section 6.2(b)",
+      "alt_refs": [],
+      "difficulty": "hard"
+    },
+    {
+      "type": "concentration_industry",
+      "threshold": 0.4,
+      "clause_ref": "Section 6.2(c)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "max_delinquency_ratio",
+      "threshold": 0.1,
+      "clause_ref": "Section 7.1(a)",
+      "alt_refs": [],
+      "difficulty": "medium"
+    },
+    {
+      "type": "max_default_ratio",
+      "threshold": 0.04,
+      "clause_ref": "Section 7.1(b)",
+      "alt_refs": [],
+      "difficulty": "medium"
+    }
+  ]
+}

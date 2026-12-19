@@ -1,0 +1,50 @@
+{
+  "name": "agreement_015",
+  "borrower": "Cedar Point Receivables Funding LLC",
+  "lender": "Keystone Credit Fund LP",
+  "has_trap": false,
+  "covenants": [
+    {
+      "type": "advance_rate",
+      "threshold": 0.8,
+      "clause_ref": "Section 2.2",
+      "alt_refs": [],
+      "difficulty": "hard"
+    },
+    {
+      "type": "facility_limit",
+      "threshold": 100000000.0,
+      "clause_ref": "Section 2.1",
+      "alt_refs": [],
+      "difficulty": "medium"
+    },
+    {
+      "type": "eligibility_max_dpd",
+      "threshold": 60,
+      "clause_ref": "Section 5.1(a)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "concentration_obligor",
+      "threshold": 0.08,
+      "clause_ref": "Section 6.2(a)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "eligibility_max_remaining_term",
+      "threshold": 60,
+      "clause_ref": "Section 5.1(b)",
+      "alt_refs": [],
+      "difficulty": "hard"
+    },
+    {
+      "type": "concentration_industry",
+      "threshold": 0.4,
+      "clause_ref": "Section 6.2(b)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "name": "agreement_007",
+  "borrower": "Ironclad Credit Trust LLC",
+  "lender": "Pinnacle Capital Partners",
+  "has_trap": false,
+  "covenants": [
+    {
+      "type": "advance_rate",
+      "threshold": 0.75,
+      "clause_ref": "Section 2.2",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "facility_limit",
+      "threshold": 150000000.0,
+      "clause_ref": "Section 2.1",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "eligibility_max_dpd",
+      "threshold": 90,
+      "clause_ref": "Section 5.1(a)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "concentration_obligor",
+      "threshold": 0.08,
+      "clause_ref": "Section 6.2(a)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "eligibility_max_remaining_term",
+      "threshold": 84,
+      "clause_ref": "Section 5.1(b)",
+      "alt_refs": [],
+      "difficulty": "medium"
+    },
+    {
+      "type": "concentration_state",
+      "threshold": 0.35,
+      "clause_ref": "Section 6.2(b)",
+      "alt_refs": [],
+      "difficulty": "hard"
+    },
+    {
+      "type": "concentration_industry",
+      "threshold": 0.25,
+      "clause_ref": "Section 6.2(c)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "max_delinquency_ratio",
+      "threshold": 0.06,
+      "clause_ref": "Section 7.1(a)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "max_default_ratio",
+      "threshold": 0.03,
+      "clause_ref": "Section 7.1(b)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "min_wa_interest_rate",
+      "threshold": 0.12,
+      "clause_ref": "Section 7.1(c)",
+      "alt_refs": [],
+      "difficulty": "medium"
+    }
+  ]
+}

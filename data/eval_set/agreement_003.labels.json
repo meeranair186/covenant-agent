@@ -1,0 +1,73 @@
+{
+  "name": "agreement_003",
+  "borrower": "Cedar Point Credit Trust LLC",
+  "lender": "Pinnacle Capital Partners",
+  "has_trap": true,
+  "covenants": [
+    {
+      "type": "advance_rate",
+      "threshold": 0.9,
+      "clause_ref": "Section 2.2",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "facility_limit",
+      "threshold": 250000000.0,
+      "clause_ref": "Section 2.1",
+      "alt_refs": [],
+      "difficulty": "medium"
+    },
+    {
+      "type": "eligibility_max_dpd",
+      "threshold": 60,
+      "clause_ref": "Section 1.1",
+      "alt_refs": [
+        "Section 5.1(a)"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "type": "concentration_obligor",
+      "threshold": 0.08,
+      "clause_ref": "Section 6.2(a)",
+      "alt_refs": [],
+      "difficulty": "medium"
+    },
+    {
+      "type": "eligibility_max_remaining_term",
+      "threshold": 48,
+      "clause_ref": "Section 5.1(b)",
+      "alt_refs": [],
+      "difficulty": "easy"
+    },
+    {
+      "type": "concentration_state",
+      "threshold": 0.35,
+      "clause_ref": "Section 6.2(b)",
+      "alt_refs": [],
+      "difficulty": "hard"
+    },
+    {
+      "type": "concentration_industry",
+      "threshold": 0.4,
+      "clause_ref": "Section 6.2(c)",
+      "alt_refs": [],
+      "difficulty": "medium"
+    },
+    {
+      "type": "max_default_ratio",
+      "threshold": 0.03,
+      "clause_ref": "Section 7.1(a)",
+      "alt_refs": [],
+      "difficulty": "hard"
+    },
+    {
+      "type": "min_wa_interest_rate",
+      "threshold": 0.08,
+      "clause_ref": "Section 7.1(b)",
+      "alt_refs": [],
+      "difficulty": "hard"
+    }
+  ]
+}

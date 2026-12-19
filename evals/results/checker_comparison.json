@@ -1,0 +1,20 @@
+{
+  "rule_scalability": [
+    {
+      "loans": 1000,
+      "seconds": 0.08,
+      "covenants_checked": 11
+    },
+    {
+      "loans": 10000,
+      "seconds": 0.134,
+      "covenants_checked": 11
+    },
+    {
+      "loans": 100000,
+      "seconds": 0.819,
+      "covenants_checked": 11
+    }
+  ],
+  "llm_vs_rule": null
+}
